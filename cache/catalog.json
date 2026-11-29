@@ -2046,7 +2046,7 @@
     "82446": {
       "category": "Armor",
       "url": "/index.php?g=home&m=product&a=show&id=502&l=en",
-      "image_url": "/Uploads/201507/559629d2a087a.jpg",
+      "image_url": "/Uploads/202611/6af43ac6bdcea.jpg",
       "code": "82446",
       "name": "Defender XD Wolf W.M.I.K.",
       "scale": "1:35"
@@ -7345,6 +7345,30 @@
       "image_url": "/Uploads/202607/6a680f9b9d251.jpg",
       "code": "84549",
       "name": "CV90-35NL IFV",
+      "scale": "1:35"
+    },
+    "80391": {
+      "category": "Aircraft",
+      "url": "/index.php?g=home&m=product&a=show&id=1912&l=en",
+      "image_url": "/Uploads/202609/6abb158c32333.jpg",
+      "code": "80391",
+      "name": "F4U-5N Corsair Late version",
+      "scale": "1:48"
+    },
+    "80157": {
+      "category": "Armor",
+      "url": "/index.php?g=home&m=product&a=show&id=1916&l=en",
+      "image_url": "/Uploads/202611/6b08eb63905cf.jpg",
+      "code": "80157",
+      "name": "COUGAR 6X6 JERRV",
+      "scale": "1:35"
+    },
+    "84561": {
+      "category": "Armor",
+      "url": "/index.php?g=home&m=product&a=show&id=1914&l=en",
+      "image_url": "/Uploads/202610/6ae30636cc896.jpg",
+      "code": "84561",
+      "name": "StuG.III Ausf.G",
       "scale": "1:35"
     }
   }
